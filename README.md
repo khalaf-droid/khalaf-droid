@@ -25,7 +25,7 @@
 
 <br/>
 
-## 🧠 Engineering Profile
+## Engineering Profile
 
 <img align="right" width="280" src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif">
 
@@ -33,11 +33,11 @@ I'm a **Full-Stack MEAN Developer** who treats software the way an architect tre
 
 **How I think about engineering:**
 
-- 🏗️ **Architecture first** — before writing a controller, I design the data model, the API contract, and the failure modes.
-- 🔐 **Security is not a feature, it's a default** — validation, sanitization, and hashing aren't "nice to have," they ship with v1.
-- ⚙️ **Systems over scripts** — I design for the 10th feature request, not just the 1st.
-- 📐 **Product-aware engineering** — I care about *why* a feature exists before I care about *how* to build it.
-- 🔁 **Iteration with discipline** — clean commits, documented decisions, and code that a teammate can read without asking me.
+- **Architecture first** — before writing a controller, I design the data model, the API contract, and the failure modes.
+- **Security is not a feature, it's a default** — validation, sanitization, and hashing aren't "nice to have," they ship with v1.
+- **Systems over scripts** — I design for the 10th feature request, not just the 1st.
+- **Product-aware engineering** — I care about *why* a feature exists before I care about *how* to build it.
+- **Iteration with discipline** — clean commits, documented decisions, and code that a teammate can read without asking me.
 
 > Currently a **Backend AI Engineer Trainee at FlyRank AI**, working on LLM integration, RAG workflows, and AI agents — and shipping production MEAN products like **Aqario Luxe** (enterprise real estate platform) and **PS-Cafe** (offline-first desktop management system).
 
@@ -47,7 +47,7 @@ I'm a **Full-Stack MEAN Developer** who treats software the way an architect tre
 
 <br/>
 
-## 🧰 Tech Stack
+## Tech Stack
 
 <table width="100%">
 <tr>
@@ -101,21 +101,21 @@ I'm a **Full-Stack MEAN Developer** who treats software the way an architect tre
 
 <br/>
 
-## ⚡ Engineering Principles
+## Engineering Principles
 
 <div align="center">
 
 | Principle | Practice |
 |:---|:---|
-| ✅ **Clean Architecture** | Controllers · Services · Models · Routes · Utils |
-| ✅ **SOLID & DRY** | Maintainable, testable, decoupled modules |
-| ✅ **RESTful API Design** | Predictable resources, consistent status codes |
-| ✅ **Security First** | Joi/Validator input validation, XSS & NoSQL protection, rate limiting |
-| ✅ **Auth & Access** | JWT-based auth, Google OAuth, Email OTP, Role-Based Access Control (RBAC) |
-| ✅ **Global Error Handling** | Centralized error middleware, no silent failures |
-| ✅ **Performance** | Lean Mongoose queries, indexing, Redis caching, minimal payloads |
-| ✅ **Logging & Observability** | Structured logs for real debugging, not `console.log` |
-| ✅ **Scalability** | Stateless services, horizontally-scalable design |
+| **Clean Architecture** | Controllers · Services · Models · Routes · Utils |
+| **SOLID & DRY** | Maintainable, testable, decoupled modules |
+| **RESTful API Design** | Predictable resources, consistent status codes |
+| **Security First** | Joi/Validator input validation, XSS & NoSQL protection, rate limiting |
+| **Auth & Access** | JWT-based auth, Google OAuth, Email OTP, Role-Based Access Control (RBAC) |
+| **Global Error Handling** | Centralized error middleware, no silent failures |
+| **Performance** | Lean Mongoose queries, indexing, Redis caching, minimal payloads |
+| **Logging & Observability** | Structured logs for real debugging, not `console.log` |
+| **Scalability** | Stateless services, horizontally-scalable design |
 
 </div>
 
@@ -123,31 +123,31 @@ I'm a **Full-Stack MEAN Developer** who treats software the way an architect tre
 
 <br/>
 
-## 🎯 Current Focus
+## Current Focus
 
 <table width="100%">
 <tr>
 <td width="25%" align="center">
 
-**🤖 Trainee @ FlyRank AI**
+**Trainee @ FlyRank AI**
 Backend AI — RAG & Agents
 
 </td>
 <td width="25%" align="center">
 
-**🛠️ Building**
+**Building**
 PS-Cafe — Offline-First Desktop
 
 </td>
 <td width="25%" align="center">
 
-**📚 Researching**
+**Researching**
 System Design & Scalable Architecture
 
 </td>
 <td width="25%" align="center">
 
-**✍️ Writing**
+**Writing**
 Arabic technical content on backend/JS
 
 </td>
@@ -158,38 +158,38 @@ Arabic technical content on backend/JS
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:00E5FF&height=3&width=100%" width="100%"/>
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### 🏠 Aqario Luxe
+### Aqario Luxe
 **Architecture:** Client-Server · MEAN Stack
 **Stack:** `Angular` `Node.js` `Express 5` `MongoDB` `Redis` `Socket.IO`
 
 Enterprise real estate management platform — my NTI MEAN Stack graduation project — covering property management, bookings, auctions, payments, KYC, notifications, and admin operations.
 
 **Highlights:**
-- 🧱 23+ data models & 20 API modules with JWT, Google OAuth, and Email OTP
-- 🖥️ Full Admin & User dashboards with role-based workflows
-- 💳 Paymob & PayPal payments, Cloudinary media, Excel export
+- 23+ data models & 20 API modules with JWT, Google OAuth, and Email OTP
+- Full Admin & User dashboards with role-based workflows
+- Paymob & PayPal payments, Cloudinary media, Excel export
 
 <a href="https://aqario-luxe.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=flat-square&logo=vercel&logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 PostpartumHeal
+### PostpartumHeal
 **Architecture:** RAG · Evidence-Grounded Clinical AI
 **Stack:** `RAG` `LLMs` `AI Agents` `Prompt Engineering` `REST APIs`
 
 Evidence-grounded clinical intelligence for postpartum mental health — retrieves from peer-reviewed guidelines (NICE, WHO, BAP) and answers with page-level citations instead of unsupported LLM output.
 
 **Highlights:**
-- 📚 Evidence Library & Clinical Workspace with document-level trails
-- ✅ Verified guidance grounded in clinical guidelines
-- 🔍 Retrieval-first AI workflow, not general LLM guessing
+- Evidence Library & Clinical Workspace with document-level trails
+- Verified guidance grounded in clinical guidelines
+- Retrieval-first AI workflow, not general LLM guessing
 
 <a href="https://github.com/khalaf-droid/PostpartumRAG"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
 <a href="https://postpartumrag.pages.dev/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=flat-square&logo=cloudflare&logoColor=white"/></a>
@@ -199,32 +199,32 @@ Evidence-grounded clinical intelligence for postpartum mental health — retriev
 <tr>
 <td width="50%" valign="top">
 
-### 🎮 PS-Cafe
+### PS-Cafe
 **Architecture:** Offline-First Desktop · Local-First Data
 **Stack:** `Angular` `Electron` `Node.js` `Express 5` `SQLite` `Prisma` `ESC/POS`
 
 Offline-first desktop system running a real business that combines a PlayStation lounge, cafe, and restaurant in one platform — built end-to-end from requirements to hardware integration.
 
 **Highlights:**
-- ⏱️ Live PS session engine with crash recovery, Single/Multi switching, device transfers
-- 🧾 POS, inventory, shifts, cash reconciliation, P&L reporting
-- 🖨️ Thermal printing (ESC/POS 58/80mm), cash drawers, Excel/CSV exports
+- Live PS session engine with crash recovery, Single/Multi switching, device transfers
+- POS, inventory, shifts, cash reconciliation, P&L reporting
+- Thermal printing (ESC/POS 58/80mm), cash drawers, Excel/CSV exports
 
 <a href="https://drive.google.com/file/d/1oLfspEbmESiE9UoPHO7PTiwLL-70RbEl/view?usp=sharing"><img src="https://img.shields.io/badge/Demo%20Video-FF5252?style=flat-square&logo=googledrive&logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🎬 Nexus — YouTube Clone
+### Nexus — YouTube Clone
 **Architecture:** Client-Server · MEAN Stack · Angular 20
 **Stack:** `Angular 20` `Node.js` `Express` `MongoDB` `Cloudinary` `Tailwind`
 
 A scalable YouTube-inspired platform built from scratch — Creator Studio, Analytics Dashboard, and a role-based Admin Panel, all engineered independently frontend and backend.
 
 **Highlights:**
-- 🎥 Creator Studio & analytics with Cloudinary media management
-- 🔐 Google Auth, Email OTP, JWT, RBAC
-- 🔔 Playlists, watch history, comments, likes, subscriptions, notifications
+- Creator Studio & analytics with Cloudinary media management
+- Google Auth, Email OTP, JWT, RBAC
+- Playlists, watch history, comments, likes, subscriptions, notifications
 
 <a href="https://github.com/khalaf-droid/Nexus-Youtube-Clone"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
 <a href="https://khalaf-droid.github.io/Nexus-Youtube-Clone/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=flat-square&logo=githubpages&logoColor=white"/></a>
@@ -237,7 +237,7 @@ A scalable YouTube-inspired platform built from scratch — Creator Studio, Anal
 
 <br/>
 
-## 📊 GitHub Analytics Dashboard
+## GitHub Analytics Dashboard
 
 <div align="center">
 
@@ -260,20 +260,20 @@ A scalable YouTube-inspired platform built from scratch — Creator Studio, Anal
 
 <br/>
 
-## 🖥️ Developer Dashboard
+## Developer Dashboard
 
 <div align="center">
 
 | | |
 |:---|:---|
-| 🟢 **Status** | Open to Full-Stack / Backend internships & freelance opportunities |
-| 🚧 **Latest Project** | Aqario Luxe — Enterprise Real Estate Platform (MEAN) |
-| 🎯 **Focus Area** | Backend AI · RAG Systems · Secure API Design |
-| ❤️ **Favorite Stack** | Angular · Node.js · Express · MongoDB |
-| 🧭 **Current Goal** | Grow into a Full-Stack / Backend Engineer role |
-| 📍 **Location** | Sohag, Egypt |
-| 🕒 **Timezone** | GMT+2 (Cairo) |
-| ☕ **Fuel** | Coffee-driven development |
+| **Status** | Open to Full-Stack / Backend internships & freelance opportunities |
+| **Latest Project** | Aqario Luxe — Enterprise Real Estate Platform (MEAN) |
+| **Focus Area** | Backend AI · RAG Systems · Secure API Design |
+| **Favorite Stack** | Angular · Node.js · Express · MongoDB |
+| **Current Goal** | Grow into a Full-Stack / Backend Engineer role |
+| **Location** | Sohag, Egypt |
+| **Timezone** | GMT+2 (Cairo) |
+| **Fuel** | Coffee-driven development |
 
 </div>
 
@@ -281,7 +281,7 @@ A scalable YouTube-inspired platform built from scratch — Creator Studio, Anal
 
 <br/>
 
-## 🗺️ Roadmap
+## Roadmap
 
 ```
 2025 ─●───────────────────────────────────────
@@ -306,20 +306,20 @@ Future ─●──────────────────────�
 
 <br/>
 
-## 🎓 Education & Certifications
+## Education & Certifications
 
 <table width="100%">
 <tr>
 <td align="center" width="50%">
 
-**🏫 B.Sc. Information Technology**
+**B.Sc. Information Technology**
 Egyptian E-Learning University (EELU)
 <sub>Fourth-Year Undergraduate · In Progress</sub>
 
 </td>
 <td align="center" width="50%">
 
-**💻 MEAN Stack Development**
+**MEAN Stack Development**
 NTI (National Telecommunication Institute)
 <sub>Completed · Jan–May 2026</sub>
 
@@ -328,14 +328,14 @@ NTI (National Telecommunication Institute)
 <tr>
 <td align="center" width="50%">
 
-**🤖 Building LLM Applications With Prompt Engineering**
+**Building LLM Applications With Prompt Engineering**
 NVIDIA Deep Learning Institute
 <sub>Nov–Dec 2025</sub>
 
 </td>
 <td align="center" width="50%">
 
-**🔐 SC-900: Security, Compliance & Identity Fundamentals**
+**SC-900: Security, Compliance & Identity Fundamentals**
 Microsoft
 <sub>Jul–Sep 2025</sub>
 
@@ -345,13 +345,13 @@ Microsoft
 
 <br/>
 
-## 🏆 Achievements
+## Achievements
 
 <table width="100%">
 <tr>
-<td align="center" width="33%">🧩 <b>Enterprise Scale</b><br/>23+ data models & 20 API modules shipped in one production platform (Aqario Luxe)</td>
-<td align="center" width="33%">🔍 <b>Evidence-Grounded AI</b><br/>Built a RAG system with page-level clinical citations (PostpartumHeal)</td>
-<td align="center" width="33%">🖨️ <b>Hardware-Grade Desktop</b><br/>Offline-first POS with thermal printing & crash recovery (PS-Cafe)</td>
+<td align="center" width="33%"><b>Enterprise Scale</b><br/>23+ data models & 20 API modules shipped in one production platform (Aqario Luxe)</td>
+<td align="center" width="33%"><b>Evidence-Grounded AI</b><br/>Built a RAG system with page-level clinical citations (PostpartumHeal)</td>
+<td align="center" width="33%"><b>Hardware-Grade Desktop</b><br/>Offline-first POS with thermal printing & crash recovery (PS-Cafe)</td>
 </tr>
 </table>
 
@@ -359,7 +359,7 @@ Microsoft
 
 <br/>
 
-## 📫 Let's Connect
+## Let's Connect
 
 <div align="center">
 
