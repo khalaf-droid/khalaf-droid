@@ -3,16 +3,15 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=780&lines=Building+with+Angular+%2B+Node.js+%2B+Express+%2B+MongoDB;Clean+Architecture+%C2%B7+Security+First+%C2%B7+Scalable+Systems;Currently+Shipping%3A+RideHub+%E2%80%94+MEAN+Stack+Ride-Hailing+PWA;Turning+Product+Ideas+Into+Production-Grade+Software" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=780&lines=Building+with+Angular+%2B+Node.js+%2B+Express+%2B+MongoDB;Clean+Architecture+%C2%B7+Security+First+%C2%B7+Scalable+Systems;Backend+AI+Engineer+Trainee+%40+FlyRank+AI+%E2%80%94+RAG+%C2%B7+LLM+Apps+%C2%B7+AI+Agents;Turning+Product+Ideas+Into+Production-Grade+Software" alt="Typing SVG" />
 
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/khalaf-hussein-492b3a338/"><img src="https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge&logo=linkedin&logoColor=00E5FF&labelColor=0F0C29" /></a>
-<a href="mailto:your-email-placeholder@example.com"><img src="https://img.shields.io/badge/Email-4F46E5?style=for-the-badge&logo=gmail&logoColor=00E5FF&labelColor=0F0C29" /></a>
+<a href="mailto:khalafhussien8@gmail.com"><img src="https://img.shields.io/badge/Email-4F46E5?style=for-the-badge&logo=gmail&logoColor=00E5FF&labelColor=0F0C29" /></a>
 <a href="https://web.facebook.com/khalaf.khan.50/"><img src="https://img.shields.io/badge/Facebook-4F46E5?style=for-the-badge&logo=facebook&logoColor=00E5FF&labelColor=0F0C29" /></a>
 <a href="https://www.instagram.com/khalafhusseinkhalaf/"><img src="https://img.shields.io/badge/Instagram-4F46E5?style=for-the-badge&logo=instagram&logoColor=00E5FF&labelColor=0F0C29" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=vercel&logoColor=00E5FF&labelColor=0F0C29" /></a>
-<sub>&nbsp;<i>(portfolio link — placeholder)</i></sub>
+<a href="https://khalaf-droid.github.io/Khalaf-Hussein-Portfoilo/"><img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=vercel&logoColor=00E5FF&labelColor=0F0C29" /></a>
 
 <br/><br/>
 
@@ -40,7 +39,7 @@ I'm a **Full-Stack MEAN Developer** who treats software the way an architect tre
 - 📐 **Product-aware engineering** — I care about *why* a feature exists before I care about *how* to build it.
 - 🔁 **Iteration with discipline** — clean commits, documented decisions, and code that a teammate can read without asking me.
 
-> Currently translating this mindset into two real products: **RideHub** (a MEAN Stack ride-hailing PWA for Egypt/MENA) and a **YouTube-inspired video platform** built on Angular 20.
+> Currently a **Backend AI Engineer Trainee at FlyRank AI**, working on LLM integration, RAG workflows, and AI agents — and shipping production MEAN products like **Aqario Luxe** (enterprise real estate platform) and **PS-Cafe** (offline-first desktop management system).
 
 <br clear="right"/>
 
@@ -56,26 +55,26 @@ I'm a **Full-Stack MEAN Developer** who treats software the way an architect tre
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=angular,typescript,javascript,html,css" />
+<img src="https://skillicons.dev/icons?i=angular,typescript,javascript,html,css,tailwind" />
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel" />
 
 **Databases**
 
-<img src="https://skillicons.dev/icons?i=mongodb" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,redis" />
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=typescript,javascript,java" />
+<img src="https://skillicons.dev/icons?i=typescript,javascript,php,java" />
 
 </td>
 <td valign="top" width="50%">
 
 **Tools & Productivity**
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github,postman,figma" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github,postman,npm" />
 
 **DevOps**
 
@@ -86,9 +85,13 @@ I'm a **Full-Stack MEAN Developer** who treats software the way an architect tre
 
 <img src="https://skillicons.dev/icons?i=windows,linux" />
 
+**AI & LLM Engineering**
+
+`RAG` · `LangChain` · `Prompt Engineering` · `AI Agents` · `LLM Applications`
+
 **API & Architecture**
 
-`REST` · `MVC` · `Clean Architecture` · `Client-Server` · `PWA`
+`REST` · `MVC` · `Clean Architecture` · `JWT` · `RBAC` · `Client-Server` · `PWA`
 
 </td>
 </tr>
@@ -107,10 +110,10 @@ I'm a **Full-Stack MEAN Developer** who treats software the way an architect tre
 | ✅ **Clean Architecture** | Controllers · Services · Models · Routes · Utils |
 | ✅ **SOLID & DRY** | Maintainable, testable, decoupled modules |
 | ✅ **RESTful API Design** | Predictable resources, consistent status codes |
-| ✅ **Security First** | Joi/Validator input validation, XSS protection, Argon2/Bcrypt hashing |
-| ✅ **Auth & Access** | JWT-based auth, Role-Based Access Control (RBAC) |
+| ✅ **Security First** | Joi/Validator input validation, XSS & NoSQL protection, rate limiting |
+| ✅ **Auth & Access** | JWT-based auth, Google OAuth, Email OTP, Role-Based Access Control (RBAC) |
 | ✅ **Global Error Handling** | Centralized error middleware, no silent failures |
-| ✅ **Performance** | Lean Mongoose queries, indexing, minimal payloads |
+| ✅ **Performance** | Lean Mongoose queries, indexing, Redis caching, minimal payloads |
 | ✅ **Logging & Observability** | Structured logs for real debugging, not `console.log` |
 | ✅ **Scalability** | Stateless services, horizontally-scalable design |
 
@@ -126,14 +129,14 @@ I'm a **Full-Stack MEAN Developer** who treats software the way an architect tre
 <tr>
 <td width="25%" align="center">
 
-**🛠️ Building**
-RideHub — MEAN PWA
+**🤖 Trainee @ FlyRank AI**
+Backend AI — RAG & Agents
 
 </td>
 <td width="25%" align="center">
 
-**🎬 Building**
-Video Platform (Angular 20)
+**🛠️ Building**
+PS-Cafe — Offline-First Desktop
 
 </td>
 <td width="25%" align="center">
@@ -161,76 +164,70 @@ Arabic technical content on backend/JS
 <tr>
 <td width="50%" valign="top">
 
-### 🚗 RideHub
-**Architecture:** Client-Server · MEAN Stack · PWA
-**Stack:** `Angular` `Node.js` `Express` `MongoDB`
+### 🏠 Aqario Luxe
+**Architecture:** Client-Server · MEAN Stack
+**Stack:** `Angular` `Node.js` `Express 5` `MongoDB` `Redis` `Socket.IO`
 
-Graduation project — a full ride-hailing PWA engineered for the Egypt/MENA market, shipped with a complete engineering documentation package: system design, database design, and API design.
+Enterprise real estate management platform — my NTI MEAN Stack graduation project — covering property management, bookings, auctions, payments, KYC, notifications, and admin operations.
 
 **Highlights:**
-- 📄 Full system + database + API design docs
-- 📱 Progressive Web App (installable, offline-aware)
-- 🌍 Built for MENA-specific ride-hailing constraints
+- 🧱 23+ data models & 20 API modules with JWT, Google OAuth, and Email OTP
+- 🖥️ Full Admin & User dashboards with role-based workflows
+- 💳 Paymob & PayPal payments, Cloudinary media, Excel export
 
-<a href="https://github.com/khalaf-droid"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
-<img src="https://img.shields.io/badge/Live%20Demo-placeholder-4F46E5?style=flat-square"/>
-<img src="https://img.shields.io/badge/Docs-placeholder-7C3AED?style=flat-square"/>
+<a href="https://aqario-luxe.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=flat-square&logo=vercel&logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 📖 Quran Streaming Platform
-**Architecture:** MEAN Stack · Secure Streaming Service
-**Stack:** `Angular` `Express` `MongoDB` `Security`
+### 🧠 PostpartumHeal
+**Architecture:** RAG · Evidence-Grounded Clinical AI
+**Stack:** `RAG` `LLMs` `AI Agents` `Prompt Engineering` `REST APIs`
 
-A production-hardened Quran audio streaming platform, built with security as a core requirement — strict validation, rate-limiting, and atomic DB operations.
+Evidence-grounded clinical intelligence for postpartum mental health — retrieves from peer-reviewed guidelines (NICE, WHO, BAP) and answers with page-level citations instead of unsupported LLM output.
 
 **Highlights:**
-- 🔐 Hardened against injection & abuse patterns
-- 🎧 Persistent audio player experience
-- 🕌 Custom Islamic-inspired design system
+- 📚 Evidence Library & Clinical Workspace with document-level trails
+- ✅ Verified guidance grounded in clinical guidelines
+- 🔍 Retrieval-first AI workflow, not general LLM guessing
 
-<a href="https://github.com/khalaf-droid/quran-streaming-platform-mean"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
-<img src="https://img.shields.io/badge/Live%20Demo-placeholder-4F46E5?style=flat-square"/>
-<img src="https://img.shields.io/badge/Docs-placeholder-7C3AED?style=flat-square"/>
+<a href="https://github.com/khalaf-droid/PostpartumRAG"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://postpartumrag.pages.dev/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=flat-square&logo=cloudflare&logoColor=white"/></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🎬 YouTube-Inspired Video Platform
-**Architecture:** MEAN Stack · Angular 20
-**Stack:** `Angular` `Node.js` `Express` `MongoDB`
+### 🎮 PS-Cafe
+**Architecture:** Offline-First Desktop · Local-First Data
+**Stack:** `Angular` `Electron` `Node.js` `Express 5` `SQLite` `Prisma` `ESC/POS`
 
-A full-stack video platform currently going through a rigorous Design QA process (consistency, states, accessibility) before implementation begins — engineering discipline applied before the first commit.
+Offline-first desktop system running a real business that combines a PlayStation lounge, cafe, and restaurant in one platform — built end-to-end from requirements to hardware integration.
 
 **Highlights:**
-- 🧪 Pre-implementation Design QA audit completed
-- 🅰️ Built on Angular 20 (signals & standalone components)
-- 🎥 Video-first UX architecture
+- ⏱️ Live PS session engine with crash recovery, Single/Multi switching, device transfers
+- 🧾 POS, inventory, shifts, cash reconciliation, P&L reporting
+- 🖨️ Thermal printing (ESC/POS 58/80mm), cash drawers, Excel/CSV exports
 
-<a href="https://github.com/khalaf-droid"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
-<img src="https://img.shields.io/badge/Live%20Demo-placeholder-4F46E5?style=flat-square"/>
-<img src="https://img.shields.io/badge/Docs-placeholder-7C3AED?style=flat-square"/>
+<a href="https://drive.google.com/file/d/1oLfspEbmESiE9UoPHO7PTiwLL-70RbEl/view?usp=sharing"><img src="https://img.shields.io/badge/Demo%20Video-FF5252?style=flat-square&logo=googledrive&logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🛠️ صنايعي (Sanayee)
-**Architecture:** Two-Sided Marketplace
-**Stack:** `Product Design` `MEAN Stack` `MENA Market`
+### 🎬 Nexus — YouTube Clone
+**Architecture:** Client-Server · MEAN Stack · Angular 20
+**Stack:** `Angular 20` `Node.js` `Express` `MongoDB` `Cloudinary` `Tailwind`
 
-A home-services marketplace concept for Egypt/MENA, shipped with a full Product Discovery Report and an interactive, animated HTML PRD.
+A scalable YouTube-inspired platform built from scratch — Creator Studio, Analytics Dashboard, and a role-based Admin Panel, all engineered independently frontend and backend.
 
 **Highlights:**
-- 📊 Full Product Discovery Report
-- 🖥️ Interactive animated PRD (HTML)
-- 🇪🇬 Localized for the Egyptian services market
+- 🎥 Creator Studio & analytics with Cloudinary media management
+- 🔐 Google Auth, Email OTP, JWT, RBAC
+- 🔔 Playlists, watch history, comments, likes, subscriptions, notifications
 
-<a href="https://github.com/khalaf-droid"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
-<img src="https://img.shields.io/badge/Live%20Demo-placeholder-4F46E5?style=flat-square"/>
-<img src="https://img.shields.io/badge/Docs-placeholder-7C3AED?style=flat-square"/>
+<a href="https://github.com/khalaf-droid/Nexus-Youtube-Clone"><img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://khalaf-droid.github.io/Nexus-Youtube-Clone/"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=flat-square&logo=githubpages&logoColor=white"/></a>
 
 </td>
 </tr>
@@ -259,18 +256,6 @@ A home-services marketplace concept for Egypt/MENA, shipped with a full Product 
 
 </div>
 
-<br/>
-
-<div align="center">
-
-### 🐍 Contribution Snake
-
-<img src="https://raw.githubusercontent.com/khalaf-droid/khalaf-droid/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-<sub><i>Generated via the GitHub Contribution Snake Action — add the workflow to your profile repo to activate it.</i></sub>
-
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:4F46E5&height=3&width=100%" width="100%"/>
 
 <br/>
@@ -281,15 +266,14 @@ A home-services marketplace concept for Egypt/MENA, shipped with a full Product 
 
 | | |
 |:---|:---|
-| 🟢 **Status** | Available for freelance / internship opportunities |
-| 🚧 **Latest Project** | RideHub — MEAN Stack Ride-Hailing PWA |
-| 🎯 **Focus Area** | Full-Stack Architecture · Secure API Design |
+| 🟢 **Status** | Open to Full-Stack / Backend internships & freelance opportunities |
+| 🚧 **Latest Project** | Aqario Luxe — Enterprise Real Estate Platform (MEAN) |
+| 🎯 **Focus Area** | Backend AI · RAG Systems · Secure API Design |
 | ❤️ **Favorite Stack** | Angular · Node.js · Express · MongoDB |
-| 🧭 **Current Goal** | Ship RideHub to production-ready quality |
-| 📍 **Location** | Egypt <sub>(placeholder — set your city)</sub> |
+| 🧭 **Current Goal** | Grow into a Full-Stack / Backend Engineer role |
+| 📍 **Location** | Sohag, Egypt |
 | 🕒 **Timezone** | GMT+2 (Cairo) |
 | ☕ **Fuel** | Coffee-driven development |
-| 🎧 **Coding Soundtrack** | *(placeholder — add your playlist link)* |
 
 </div>
 
@@ -302,12 +286,12 @@ A home-services marketplace concept for Egypt/MENA, shipped with a full Product 
 ```
 2025 ─●───────────────────────────────────────
       │  Mastering MEAN Stack fundamentals
-      │  Team projects (LUXE ESTATES, ZoomCarApp)
+      │  Team projects & intensive hands-on training
       │
 2026 ─●───────────────────────────────────────
-      │  Shipping RideHub to production
-      │  Deepening System Design & NestJS
-      │  Building the video platform end-to-end
+      │  Graduated NTI MEAN Stack program (Aqario Luxe)
+      │  Backend AI Engineer Trainee @ FlyRank AI
+      │  Building LLM / RAG applications & AI agents
       │
 2027 ─●───────────────────────────────────────
       │  Contributing to real open-source projects
@@ -322,28 +306,42 @@ Future ─●──────────────────────�
 
 <br/>
 
-## 🎓 Certifications
+## 🎓 Education & Certifications
 
 <table width="100%">
 <tr>
 <td align="center" width="50%">
 
-**🏫 Computer Science**
-Egyptian E-Learning University
-<sub>In Progress</sub>
+**🏫 B.Sc. Information Technology**
+Egyptian E-Learning University (EELU)
+<sub>Fourth-Year Undergraduate · In Progress</sub>
 
 </td>
 <td align="center" width="50%">
 
 **💻 MEAN Stack Development**
 NTI (National Telecommunication Institute)
-<sub>Trainee</sub>
+<sub>Completed · Jan–May 2026</sub>
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+**🤖 Building LLM Applications With Prompt Engineering**
+NVIDIA Deep Learning Institute
+<sub>Nov–Dec 2025</sub>
+
+</td>
+<td align="center" width="50%">
+
+**🔐 SC-900: Security, Compliance & Identity Fundamentals**
+Microsoft
+<sub>Jul–Sep 2025</sub>
 
 </td>
 </tr>
 </table>
-
-<sub><i>Additional certifications — placeholders, add as earned.</i></sub>
 
 <br/>
 
@@ -351,9 +349,9 @@ NTI (National Telecommunication Institute)
 
 <table width="100%">
 <tr>
-<td align="center" width="33%">🧩 <b>System Design</b><br/>Authored full documentation packages (DB + API + architecture) for RideHub</td>
-<td align="center" width="33%">🔍 <b>Design QA Discipline</b><br/>Ran a full audit on Stitch-generated UI before writing a single Angular component</td>
-<td align="center" width="33%">✍️ <b>Community Content</b><br/>Regularly publishes backend/JS explainers in Egyptian Arabic on LinkedIn</td>
+<td align="center" width="33%">🧩 <b>Enterprise Scale</b><br/>23+ data models & 20 API modules shipped in one production platform (Aqario Luxe)</td>
+<td align="center" width="33%">🔍 <b>Evidence-Grounded AI</b><br/>Built a RAG system with page-level clinical citations (PostpartumHeal)</td>
+<td align="center" width="33%">🖨️ <b>Hardware-Grade Desktop</b><br/>Offline-first POS with thermal printing & crash recovery (PS-Cafe)</td>
 </tr>
 </table>
 
@@ -366,10 +364,8 @@ NTI (National Telecommunication Institute)
 <div align="center">
 
 <a href="https://www.linkedin.com/in/khalaf-hussein-492b3a338/"><img src="https://img.shields.io/badge/LinkedIn-0F0C29?style=for-the-badge&logo=linkedin&logoColor=00E5FF"/></a>
-<a href="mailto:your-email-placeholder@example.com"><img src="https://img.shields.io/badge/Email-0F0C29?style=for-the-badge&logo=gmail&logoColor=00E5FF"/></a>
-<img src="https://img.shields.io/badge/Twitter%2FX-0F0C29?style=for-the-badge&logo=x&logoColor=7C3AED"/> <sub><i>(placeholder)</i></sub>
-<img src="https://img.shields.io/badge/Discord-0F0C29?style=for-the-badge&logo=discord&logoColor=7C3AED"/> <sub><i>(placeholder)</i></sub>
-<img src="https://img.shields.io/badge/Portfolio-0F0C29?style=for-the-badge&logo=vercel&logoColor=00E5FF"/> <sub><i>(placeholder)</i></sub>
+<a href="mailto:khalafhussien8@gmail.com"><img src="https://img.shields.io/badge/Email-0F0C29?style=for-the-badge&logo=gmail&logoColor=00E5FF"/></a>
+<a href="https://khalaf-droid.github.io/Khalaf-Hussein-Portfoilo/"><img src="https://img.shields.io/badge/Portfolio-0F0C29?style=for-the-badge&logo=vercel&logoColor=00E5FF"/></a>
 
 </div>
 
@@ -382,3 +378,4 @@ NTI (National Telecommunication Institute)
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:4F46E5,100:0F0C29&height=150&section=footer" width="100%"/>
+
